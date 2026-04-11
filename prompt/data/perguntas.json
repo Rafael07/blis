@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "categoria": "Formatacao",
+        "pergunta": "Extraia as entidades (Empresa, Valor, Moeda) do seguinte texto: 'A startup ByteFlow recebeu um aporte de dez milhões de dólares da VentureCap na última terça-feira'."
+    },
+    {
+        "id": 2,
+        "categoria": "Tecnica",
+        "pergunta": "Como devo configurar o retention_policy em um bucket do Google Cloud Storage para garantir conformidade com a LGPD?"
+    },
+    {
+        "id": 3,
+        "categoria": "Logica",
+        "pergunta": "Se um cliente comprou R$ 500,00 em produtos, teve um desconto de 10% e pagou R$ 50,00 de frete, qual o valor final líquido da venda?"
+    },
+    {
+        "id": 4,
+        "categoria": "Arquitetura",
+        "pergunta": "Explique a diferença entre uma arquitetura Lambda e uma arquitetura Kappa."
+    },
+    {
+        "id": 5,
+        "categoria": "Modelagem",
+        "pergunta": "Crie um esquema de tabela dimensão para produtos em um Data Warehouse, incluindo campos de data de validade e categoria."
+    }
+]

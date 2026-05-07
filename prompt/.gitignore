@@ -1,3 +1,7 @@
+# Claude Code assistance files
+CLAUDE.md
+.claude/
+
 # Python-generated files
 __pycache__/
 *.py[oc]
@@ -8,5 +12,11 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Environment and secrets
 .env
+
+# Logs
+logs/
+
 .git

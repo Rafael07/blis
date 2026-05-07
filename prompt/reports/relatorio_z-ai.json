@@ -1,0 +1,12 @@
+[
+    {
+        "Modelo":"z-ai",
+        "Pergunta":"A cafeteria tinha 23 maçãs. Se eles usaram 20 para fazer o almoço e compraram mais 6, com quantas maçãs eles ficaram?",
+        "Tempo_Resposta_Segundos":107.35,
+        "Roteamento":"Simples (Rota Direta)",
+        "Zero-Shot":"A cafeteria começou com 23 maçãs. Após usar 20 para o almoço, restaram 3 maçãs (23 - 20 = 3). Depois de comprar mais 6, ficaram com 9 maçãs no total (3 + 6 = 9).",
+        "Few-Shot":"9 maçãs.",
+        "Persona Sênior":"Para resolver este problema, vamos seguir os passos:\n\n1. Começamos com 23 maçãs\n2. Eles usaram 20 maçãs para o almoço: 23 - 20 = 3 maçãs restantes\n3. Depois compraram mais 6 maçãs: 3 + 6 = 9 maçãs\n\nPortanto, a cafeteria ficou com **9 maçãs** no total.",
+        "Saída Estruturada (JSON)":"```json\n{\n  \"topico\": \"Matemática Básica - Operações Aritméticas\",\n  \"resumo\": \"O problema envolve subtrair as maçãs usadas do total inicial e depois adicionar as maçãs compradas para determinar o resultado final.\",\n  \"complexidade\": \"Básico\",\n  \"confianca\": 1.0\n}\n```"
+    }
+]

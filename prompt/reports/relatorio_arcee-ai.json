@@ -1,0 +1,12 @@
+[
+    {
+        "Modelo":"arcee-ai",
+        "Pergunta":"A cafeteria tinha 23 maçãs. Se eles usaram 20 para fazer o almoço e compraram mais 6, com quantas maçãs eles ficaram?",
+        "Tempo_Resposta_Segundos":115.25,
+        "Roteamento":"Simples (Rota Direta)",
+        "Zero-Shot":"A cafeteria começou com 23 maçãs. Após usar 20 para o almoço, restaram 3 maçãs. Em seguida, compraram mais 6 maçãs, totalizando 9 maçãs.",
+        "Few-Shot":"Eles ficaram com 9 maçãs.",
+        "Persona Sênior":"Vamos resolver este problema passo a passo:\n\n1. Inicialmente, a cafeteria tinha 23 maçãs.\n\n2. Eles usaram 20 maçãs para fazer o almoço:\n   23 - 20 = 3 maçãs restantes\n\n3. Depois, eles compraram mais 6 maçãs:\n   3 + 6 = 9 maçãs\n\nPortanto, a cafeteria ficou com 9 maçãs.\n\nPara representar este problema em Python:\n\n```python\n# Quantidade inicial de maçãs\nmaçãs_iniciais = 23\n\n# Maçãs usadas para o almoço\nmaçãs_usadas = 20\n\n# Maçãs restantes após o uso\nmaçãs_restantes = maçãs_iniciais - maçãs_usadas\n\n# Maçãs compradas\nmaçãs_compradas = 6\n\n# Total final de maçãs\ntotal_final = maçãs_restantes + maçãs_compradas\n\nprint(f\"A cafeteria ficou com {total_final} maçãs.\")\n```\n\nEste código produzirá a saída:\n```\nA cafeteria ficou com 9 maçãs.\n```",
+        "Saída Estruturada (JSON)":"{\"description\": \"Esquema para garantir sa\\u00eddas estruturadas e compar\\u00e1veis nas respostas JSON\", \"properties\": {\"topico\": {\"description\": \"O assunto principal da pergunta\", \"title\": \"Topico\", \"type\": \"string\"}, \"resumo\": {\"description\": \"Resumo da explica\\u00e7\\u00e3o t\\u00e9cnica\", \"title\": \"Resumo\", \"type\": \"string\"}, \"complexidade\": {\"description\": \"N\\u00edvel: B\\u00e1sico, Intermedi\\u00e1rio ou Avan\\u00e7ado\", \"title\": \"Complexidade\", \"type\": \"string\"}, \"confianca\": {\"description\": \"N\\u00edvel de confian\\u00e7a da resposta (0.0 a 1.0)\", \"title\": \"Confianca\", \"type\": \"number\"}}, \"required\": [\"topico\", \"resumo\", \"complexidade\", \"confianca\"], \"title\": \"AnaliseTecnica\", \"type\": \"object\"}"
+    }
+]

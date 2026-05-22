@@ -1,0 +1,38 @@
+# Políticas e FAQs do Consultório Odontológico "Sorriso Saudável"
+
+## 1. Regras de Agendamento, Reagendamento e Cancelamento
+- **Cancelamento de Consultas**: O paciente pode cancelar ou remarcar sua consulta sem custo desde que faça a solicitação com pelo menos 24 horas de antecedência. 
+- **Cancelamentos Tardios**: Cancelamentos feitos com menos de 24 horas de antecedência estão sujeitos a uma taxa de cancelamento tardio no valor fixo de R$ 50,00, a ser cobrada na próxima consulta.
+- **Não Comparecimento (No-show)**: Caso o paciente não compareça à consulta agendada sem aviso prévio, será cobrada uma taxa de no-show equivalente a 50% do valor da consulta geral (R$ 50,00).
+- **Tolerância de Atraso**: Há uma tolerância padrão de até 15 minutos de atraso para qualquer consulta. Atrasos superiores a 15 minutos estarão sujeitos a reagendamento se a agenda do profissional do dia estiver cheia, para evitar o atraso dos pacientes seguintes.
+
+## 2. Horário de Funcionamento
+- O consultório funciona de segunda a sexta-feira, das 08:00 às 18:00.
+- Aos sábados, o consultório funciona em regime de plantão apenas para urgências, das 08:00 às 12:00.
+- Não há atendimento aos domingos e feriados nacionais.
+
+## 3. Formas de Pagamento e Parcelamento
+- **Formas de Pagamento Aceitas**: Dinheiro, PIX, Cartão de Débito e Cartão de Crédito (Visa, Mastercard, Elo e Amex).
+- **Parcelamento**: 
+  - Tratamentos com valor total de até R$ 500,00 podem ser parcelados em até 3x sem juros no cartão de crédito.
+  - Tratamentos entre R$ 500,01 e R$ 2.000,00 podem ser parcelados em até 6x sem juros.
+  - Tratamentos acima de R$ 2.000,00 (como implantes e aparelhos) podem ser parcelados em até 10x sem juros.
+  - O pagamento por PIX oferece um desconto de 5% sobre o valor total de qualquer tratamento (exceto mensalidades de ortodontia).
+
+## 4. Convênios Médicos e Odontológicos
+- O consultório atende de forma direta pelos seguintes planos/convênios parceiros: Amil Dental, SulAmérica Odonto, OdontoPrev e Bradesco Dental.
+- Para convênios não atendidos diretamente, emitimos nota fiscal completa e fornecemos o relatório clínico necessário para que o paciente solicite o reembolso diretamente com sua operadora de saúde.
+
+## 5. Tabela de Referência de Procedimentos e Valores Básicos
+- **Consulta de Avaliação Geral**: R$ 100,00 (inclui exame clínico básico).
+- **Limpeza Profissional (Profilaxia)**: R$ 150,00 (inclui remoção de tártaro e aplicação de flúor).
+- **Restauração de Resina Fotopolimerizável**: R$ 220,00 por elemento.
+- **Tratamento de Canal (Endodontia)**: R$ 850,00 por dente (pode variar de acordo com o número de canais).
+- **Extração Dentária Simples**: R$ 350,00.
+- **Clareamento Dental Caseiro**: R$ 600,00 (inclui moldeiras e gel clareador).
+- **Mensalidade de Aparelho Ortodôntico (Manutenção)**: R$ 150,00.
+- **Implante Dentário Unitário**: R$ 2.800,00 (não inclui a prótese sobre implante, que é orçada separadamente).
+
+## 6. Primeiras Consultas e Documentação
+- Para a primeira consulta, pedimos que o paciente chegue com 10 minutos de antecedência para preenchimento da ficha cadastral de anamnese.
+- É obrigatório apresentar um documento oficial com foto e, se aplicável, a carteirinha do convênio odontológico ativo.

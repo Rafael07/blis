@@ -1,0 +1,48 @@
+version: 2
+
+sources:
+  - name: raw_data
+    schema: raw
+    tables:
+      - name: patients
+      - name: appointments
+
+models:
+  - name: dim_patients
+    description: "Tabela dimensional contendo dados cadastrais de pacientes higienizados e idade calculada."
+    columns:
+      - name: patient_id
+        description: "Chave primária do paciente."
+        tests:
+          - unique
+          - not_null
+      - name: name
+        description: "Nome completo do paciente."
+        tests:
+          - not_null
+
+  - name: fact_appointments
+    description: "Tabela de fatos contendo dados transacionais de consultas e agendamentos realizados no consultório."
+    columns:
+      - name: appointment_id
+        description: "Chave primária do agendamento."
+        tests:
+          - unique
+          - not_null
+      - name: patient_id
+        description: "Chave estrangeira apontando para o paciente."
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_patients')
+              field: patient_id
+      - name: status
+        description: "Estado do agendamento."
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['completed', 'scheduled', 'cancelled']
+      - name: price
+        description: "Valor cobrado pelo procedimento."
+        tests:
+          - not_null

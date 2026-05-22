@@ -1,0 +1,14 @@
+dental_profile:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('POSTGRES_HOST', 'db') }}"
+      port: 5432
+      user: "{{ env_var('POSTGRES_USER', 'postgres') }}"
+      password: "{{ env_var('POSTGRES_PASSWORD', 'postgres_secure_pass') }}"
+      dbname: "{{ env_var('POSTGRES_DB', 'dental_clinic') }}"
+      schema: analytics
+      threads: 1
+      keepalives_idle: 0
+      connect_timeout: 10
